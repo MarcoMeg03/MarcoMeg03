@@ -14,15 +14,18 @@
 
 ## 🔭 Progetti principali
 
-### 🛒 [E-commerce](https://github.com/giusopo/E-commerce)
+### 🥫 [ZeroWasteHome](https://github.com/a-ture/ZeroWasteHome)
 
-Web app e-commerce in Java con una pipeline completa su GitHub Actions: CI, build dell'immagine Docker, analisi di sicurezza con CodeQL, mutation testing, verifica formale con OpenJML e benchmark automatici.
+Web app full-stack per la gestione intelligente di dispensa e frigorifero: scadenze degli alimenti, ricette con i prodotti in scadenza, lista della spesa automatica e dati sui prodotti da Open Food Facts.
+
+Progetto in team di **8 sviluppatori e 2 project manager**, gestito come un progetto reale: requisiti (RAD), system e object design (SDD, ODD), piano di test, gestione della configurazione e dei rischi, meeting con agenda e minuta e retrospettiva finale. Coordinamento del team su **Slack**.
 
 ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![CodeQL](https://img.shields.io/badge/CodeQL-57606A?style=flat-square&logo=github&logoColor=white)
-![OpenJML](https://img.shields.io/badge/OpenJML-6E40C9?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JUnit + Mockito](https://img.shields.io/badge/JUnit_+_Mockito-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square)
 
 ### 🧠 [Tesi: framework multi-agente per lo sviluppo software](https://github.com/giusopo/A-multi-agent-framework-for-automating-software-development-processes)
 
@@ -34,6 +37,18 @@ Ho sviluppato l'**[Architect Agent](https://github.com/giusopo/A-multi-agent-fra
 ![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-0F766E?style=flat-square)
 
+### 🛒 [E-commerce](https://github.com/giusopo/E-commerce)
+
+Web app e-commerce in Java con una pipeline completa su GitHub Actions: CI, build dell'immagine Docker, analisi di sicurezza con CodeQL, mutation testing, verifica formale con OpenJML e benchmark automatici.
+
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![CodeQL](https://img.shields.io/badge/CodeQL-57606A?style=flat-square&logo=github&logoColor=white)
+![JUnit + Mockito](https://img.shields.io/badge/JUnit_+_Mockito-25A162?style=flat-square&logo=junit5&logoColor=white)
+![OpenJML](https://img.shields.io/badge/OpenJML-6E40C9?style=flat-square)
+
+
 ### ⛏️ [MineFIA](https://github.com/MarcoMeg03/MineFIA)
 
 Agenti che imparano a giocare a Minecraft (MineRL) con imitation learning e reinforcement learning con feedback umano. Include un ambiente Docker pronto all'uso.
@@ -41,12 +56,6 @@ Agenti che imparano a giocare a Minecraft (MineRL) con imitation learning e rein
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-### 🥫 [ZeroWasteHome](https://github.com/a-ture/ZeroWasteHome)
-
-App Java per la gestione intelligente di dispensa e frigorifero.
-
-![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
 
 ## 🛠️ Tecnologie
 
