@@ -42,8 +42,7 @@
     <text class="h" x="42" y="128" fill="url(#grad)">Software engineering,</text>
     <text class="h" x="42" y="176" fill="url(#grad)">automazione e AI.</text>
   </g>
-  <text class="s sub" x="44" y="214">Laurea Magistrale · CI/CD · qualità del codice</text>
-
+  
   <g class="panel">
   <rect x="548" y="46" width="292" height="168" rx="12" fill="#7d8590" fill-opacity="0.06" stroke="#7d8590" stroke-opacity="0.3"/>
   <circle cx="572" cy="70" r="4" fill="#2f81f7"/>
