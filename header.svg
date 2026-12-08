@@ -30,7 +30,6 @@
     <ellipse cx="760" cy="20" rx="260" ry="150" fill="url(#glowB)"/>
     <ellipse cx="90" cy="250" rx="240" ry="130" fill="url(#glowV)"/>
   </g>
-  <rect x="0.5" y="0.5" width="879" height="259" rx="18" fill="none" stroke="#7d8590" stroke-opacity="0.3" stroke-width="1"/>
 
   <g class="txt">
     <text class="k" x="44" y="72">// ciao, sono Marco</text>
