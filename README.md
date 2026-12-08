@@ -1,35 +1,65 @@
-# Ciao, sono Marco 👋
+<img src="header.svg" width="100%" alt="Ciao, sono Marco · Software engineering, automazione e AI">
 
-Laureato in Informatica e studente di Laurea Magistrale in **Software Engineering**, con un focus sull'automazione dei processi di sviluppo (CI/CD), sulla qualità e sulla sicurezza del codice.
+<p>
+  <a href="https://www.linkedin.com/in/marco-meglio-21901b2bb"><img src="https://img.shields.io/badge/LinkedIn-2F81F7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:megliomarco6@gmail.com"><img src="https://img.shields.io/badge/Email-6979F8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/marco_meg03/"><img src="https://img.shields.io/badge/Instagram-A371F7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
-Ho lavorato anche a diversi progetti accademici su **AI** e **sistemi multi-agente**.
+## 🙋 Chi sono
 
-### 🔭 Progetti accademici principali
+- 🎓 Laureato in Informatica, oggi studente di **Laurea Magistrale in Software Engineering**
+- ⚙️ Mi interessano l'automazione dei processi di sviluppo (**CI/CD**), la **qualità** e la **sicurezza** del codice
+- 🤖 Ho lavorato a progetti accademici su **AI** e **sistemi multi-agente**
 
-- **[E-commerce](https://github.com/giusopo/E-commerce)**
-  Web app e-commerce in Java con una pipeline completa su GitHub Actions: CI, build dell'immagine **Docker**, analisi di sicurezza con **CodeQL**, **mutation testing**, verifica formale con **OpenJML** e benchmark automatici.
+## 🔭 Progetti principali
 
-- **Tesi: [A multi-agent framework for automating software development processes](https://github.com/giusopo/A-multi-agent-framework-for-automating-software-development-processes)**
-  Framework di agenti LLM che automatizzano le fasi del processo di sviluppo software (progetto di gruppo).
-  Ho sviluppato l'**[Architect Agent](https://github.com/giusopo/A-multi-agent-framework-for-automating-software-development-processes/tree/main/agents/Architect_agent)**: dal documento dei requisiti (RAD) individua i driver architetturali, propone architetture candidate e scompone il sistema in componenti seguendo l'Attribute-Driven Design, con RAG su ChromaDB e AutoGen.
+### 🛒 [E-commerce](https://github.com/giusopo/E-commerce)
 
-- **[ZeroWasteHome](https://github.com/a-ture/ZeroWasteHome)**
-  App Java per la gestione intelligente di dispensa e frigorifero.
-  
-- **[MineFIA](https://github.com/MarcoMeg03/MineFIA)**
-  Agenti che imparano a giocare a Minecraft (MineRL) con imitation learning e reinforcement learning con feedback umano. Include un ambiente **Docker** pronto all'uso.
+Web app e-commerce in Java con una pipeline completa su GitHub Actions: CI, build dell'immagine Docker, analisi di sicurezza con CodeQL, mutation testing, verifica formale con OpenJML e benchmark automatici.
 
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![CodeQL](https://img.shields.io/badge/CodeQL-57606A?style=flat-square&logo=github&logoColor=white)
+![OpenJML](https://img.shields.io/badge/OpenJML-6E40C9?style=flat-square)
 
+### 🧠 [Tesi: framework multi-agente per lo sviluppo software](https://github.com/giusopo/A-multi-agent-framework-for-automating-software-development-processes)
 
-### 🛠️ Tecnologie
+*A multi-agent framework for automating software development processes*: framework di agenti LLM che automatizzano le fasi del processo di sviluppo software (progetto di gruppo).
+Ho sviluppato l'**[Architect Agent](https://github.com/giusopo/A-multi-agent-framework-for-automating-software-development-processes/tree/main/agents/Architect_agent)**: dal documento dei requisiti (RAD) individua i driver architetturali, propone architetture candidate e scompone il sistema in componenti seguendo l'Attribute-Driven Design.
 
-- **DevOps & strumenti:** Git · GitHub Actions · Docker · CodeQL · Dependabot · Linux
-- **Testing & qualità:** mutation testing · OpenJML · benchmark
-- **Linguaggi:** Java · SQL · JavaScript · Python
-- **AI & LLM:** PyTorch · AutoGen · RAG · ChromaDB · Reinforcement Learning
-- **Sviluppo assistito da AI:** Claude · ChatGPT
-- **Web:** Servlet/JSP
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AutoGen](https://img.shields.io/badge/AutoGen-0F766E?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-0F766E?style=flat-square)
 
-### 📫 Contatti
+### ⛏️ [MineFIA](https://github.com/MarcoMeg03/MineFIA)
 
-[LinkedIn](https://www.linkedin.com/in/marco-meglio-21901b2bb) · [Instagram](https://www.instagram.com/marco_meg03/) · [megliomarco6@gmail.com](mailto:megliomarco6@gmail.com)
+Agenti che imparano a giocare a Minecraft (MineRL) con imitation learning e reinforcement learning con feedback umano. Include un ambiente Docker pronto all'uso.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### 🥫 [ZeroWasteHome](https://github.com/a-ture/ZeroWasteHome)
+
+App Java per la gestione intelligente di dispensa e frigorifero.
+
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+
+## 🛠️ Tecnologie
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,githubactions,docker,linux,java,mysql,js,py,pytorch&perline=9" alt="Git, GitHub Actions, Docker, Linux, Java, MySQL, JavaScript, Python, PyTorch" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CodeQL-57606A?style=flat-square&logo=github&logoColor=white" alt="CodeQL" />
+  <img src="https://img.shields.io/badge/Dependabot-025E8C?style=flat-square&logo=dependabot&logoColor=white" alt="Dependabot" />
+  <img src="https://img.shields.io/badge/Mutation_testing-6E40C9?style=flat-square" alt="Mutation testing" />
+  <img src="https://img.shields.io/badge/OpenJML-6E40C9?style=flat-square" alt="OpenJML" />
+  <img src="https://img.shields.io/badge/Servlet%2FJSP-E76F00?style=flat-square" alt="Servlet/JSP" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square" alt="ChatGPT" />
+</p>
