@@ -1,18 +1,18 @@
 <img src="header.svg" width="100%" alt="Ciao, sono Marco · Software engineering, automazione e AI">
 
-<p>
-  <a href="https://www.linkedin.com/in/marco-meglio-21901b2bb"><img src="https://img.shields.io/badge/LinkedIn-2F81F7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:megliomarco6@gmail.com"><img src="https://img.shields.io/badge/Email-6979F8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/marco_meg03/"><img src="https://img.shields.io/badge/Instagram-A371F7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
 
-## 🙋 Chi sono
+<p>
+  <a href="https://www.linkedin.com/in/marco-meglio-21901b2bb"><img src="btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="mailto:megliomarco6@gmail.com"><img src="btn-email.svg" height="40" alt="Email"></a>
+  <a href="https://www.instagram.com/marco_meg03/"><img src="btn-instagram.svg" height="40" alt="Instagram"></a>
+</p>
+## :crystal_ball: Chi sono
 
 - 🎓 Laureato in Informatica, oggi studente di **Laurea Magistrale in Software Engineering**
 - ⚙️ Mi interessano l'automazione dei processi di sviluppo (**CI/CD**), la **qualità** e la **sicurezza** del codice
 - 🤖 Ho lavorato a progetti accademici su **AI** e **sistemi multi-agente**
 
-## 🔭 Progetti principali
+## Progetti principali
 
 ### 🥫 [ZeroWasteHome](https://github.com/a-ture/ZeroWasteHome)
 
@@ -33,9 +33,11 @@ Progetto in team di **8 sviluppatori e 2 project manager**, gestito come un prog
 Ho sviluppato l'**[Architect Agent](https://github.com/giusopo/A-multi-agent-framework-for-automating-software-development-processes/tree/main/agents/Architect_agent)**: dal documento dei requisiti (RAD) individua i driver architetturali, propone architetture candidate e scompone il sistema in componenti seguendo l'Attribute-Driven Design.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AutoGen](https://img.shields.io/badge/AutoGen-0F766E?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-0F766E?style=flat-square)
+![AutoGen](https://img.shields.io/badge/AutoGen-7B3FE4?style=flat-square)
+![LM Studio](https://img.shields.io/badge/LM_Studio-D63384?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1F8A70?style=flat-square&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-57606A?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-E8590C?style=flat-square)
 
 ### 🛒 [E-commerce](https://github.com/giusopo/E-commerce)
 
