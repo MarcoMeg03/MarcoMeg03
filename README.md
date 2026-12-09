@@ -15,6 +15,8 @@
 
 ## Progetti principali
 
+:shipit:
+
 ### 🥫 [ZeroWasteHome](https://github.com/a-ture/ZeroWasteHome)
 
 Web app full-stack per la gestione intelligente di dispensa e frigorifero: scadenze degli alimenti, ricette con i prodotti in scadenza, lista della spesa automatica e dati sui prodotti da Open Food Facts.
