@@ -13,9 +13,7 @@
 - ⚙️ Mi interessano l'automazione dei processi di sviluppo (**CI/CD**), la **qualità** e la **sicurezza** del codice
 - 🤖 Ho lavorato a progetti accademici su **AI** e **sistemi multi-agente**
 
-## Progetti principali
-
-:shipit:
+## :shipit: Progetti principali
 
 ### 🥫 [ZeroWasteHome](https://github.com/a-ture/ZeroWasteHome)
 
