@@ -7,13 +7,13 @@
   <a href="https://www.instagram.com/marco_meg03/"><img src="btn-instagram.svg" height="40" alt="Instagram"></a>
 </p>
 
-## :crystal_ball: Chi sono
+## :shipit: Chi sono
 
 - 🎓 Laureato in Informatica, oggi studente di **Laurea Magistrale in Software Engineering**
 - ⚙️ Mi interessano l'automazione dei processi di sviluppo (**CI/CD**), la **qualità** e la **sicurezza** del codice
 - 🤖 Ho lavorato a progetti accademici su **AI** e **sistemi multi-agente**
 
-## :shipit: Progetti principali
+## Progetti principali
 
 ### 🥫 [ZeroWasteHome](https://github.com/a-ture/ZeroWasteHome)
 
