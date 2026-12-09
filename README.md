@@ -1,12 +1,5 @@
 <img src="header.svg" width="100%" alt="Ciao, sono Marco · Software engineering, automazione e AI">
 
-
-<p>
-  <a href="https://www.linkedin.com/in/marco-meglio-21901b2bb"><img src="btn-linkedin.svg" height="40" alt="LinkedIn"></a>
-  <a href="mailto:megliomarco6@gmail.com"><img src="btn-email.svg" height="40" alt="Email"></a>
-  <a href="https://www.instagram.com/marco_meg03/"><img src="btn-instagram.svg" height="40" alt="Instagram"></a>
-</p>
-
 <p>
   <img align="right" src="coffee.svg" height="104" alt="">
   <a href="https://www.linkedin.com/in/marco-meglio-21901b2bb"><img src="btn-linkedin.svg" height="40" alt="LinkedIn"></a>
